@@ -53,5 +53,5 @@ Vijay Kumar
 ## 🙏 Acknowledgment
 
 This project was developed as part of Task 7 assigned by Synent Tech.
-I would like to thank Synent Tech for providing this opportunity to enhance my practical programming skills.
+I would like to thank Synent Technologies for providing this opportunity to enhance my practical programming skills.
 
